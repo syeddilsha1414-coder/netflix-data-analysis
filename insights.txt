@@ -1,0 +1,5 @@
+1. Netflix has more Movies than TV Shows.
+2. United States produces the highest content.
+3. Some columns like director and cast have missing values.
+4. Movies dominate the platform compared to TV Shows.
+5. Visualization helps understand data trends easily.
